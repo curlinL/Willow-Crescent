@@ -34,8 +34,6 @@ body {
   transition: all 0.3s ease 0s;
 }
 
-.hero_section .call_to-btn {}
-
 .call_to-btn img {
   width: 18px;
   margin-left: 10px;
@@ -290,14 +288,13 @@ a:focus {
 .imgwhy {
   border-radius: 70px;
   box-shadow: 5px 10px #6ebca863;
-  transition: transform .3s;
+  transition: transform .3s, opacity .3s;
 }
 img.imgwhy:hover {
   transform: scale(1.1);
-  size: 130%;
   border-radius: 70px;
   box-shadow: 5px 10px #00000063;
-  opacity: 70% 3s;
+  opacity: 0.7;
 }
 /* end why section */
 
